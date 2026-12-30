@@ -1,14 +1,20 @@
 # FileSure — Company Search Application
 
-FileSure is a responsive company-search web application developed using React and Vite. It allows users to search company records using current company names, previous names and company registration numbers.
+**FileSure** is a responsive company-search web application built using React and Vite. It helps users find company records using current company names, previous names and company registration numbers.
+
+## Live Demo
+
+Visit the deployed application: https://filesure-company-search-gas3.vercel.app/
+
+GitHub Repository: https://github.com/Raj-Vaishnavi/filesure-company-search
 
 ## Features
 
 - Search by current company name.
 - Search by previous company name.
-- Search by exact company registration number.
+- Search by company registration number.
 - Fuzzy search to handle spelling mistakes.
-- Filter records by state and company status.
+- Filter companies by state and status.
 - Apply multiple filters together.
 - Display company information and distinguish duplicate company names.
 - Handle blank previous names and empty search results.
@@ -18,17 +24,19 @@ FileSure is a responsive company-search web application developed using React an
 
 ## Technology Stack
 
-- React
-- JavaScript
-- Vite
-- CSS
-- Papa Parse
-- Fuse.js
-- Node.js and npm
+- React — User interface
+- JavaScript — Application logic
+- Vite — Development and build tooling
+- CSS — Styling and responsive layout
+- Papa Parse — CSV parsing
+- Fuse.js — Fuzzy search
+- Node.js and npm — Runtime and package management
+- Git and GitHub — Version control
+- Vercel — Deployment
 
 ## Dataset
 
-The application was developed and validated using a 600-record CSV dataset containing seven fields:
+The application uses a CSV dataset containing 600 company records and seven fields:
 
 - Company number
 - Current company name
@@ -36,11 +44,9 @@ The application was developed and validated using a 600-record CSV dataset conta
 - State
 - Incorporation date
 - Company status
-- Paid-up capital
+- Paid-up capital in INR
 
-The original assignment dataset is not included in this repository pending confirmation of its redistribution permissions.
-
-## Local Setup
+## Project Setup
 
 ### Prerequisites
 
@@ -53,10 +59,10 @@ The original assignment dataset is not included in this repository pending confi
 Clone the repository:
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL]
+git clone https://github.com/Raj-Vaishnavi/filesure-company-search.git
 ```
 
-Navigate to the project folder:
+Navigate into the project:
 
 ```bash
 cd filesure-company-search
@@ -78,13 +84,13 @@ Open the local URL displayed in the terminal.
 
 ## Production Build
 
-To generate a production build:
+Generate the production build:
 
 ```bash
 npm run build
 ```
 
-To preview the production build locally:
+Preview the production build:
 
 ```bash
 npm run preview
@@ -92,11 +98,27 @@ npm run preview
 
 ## Validation
 
-The application underwent manual browser testing across 13 validation categories, including search, fuzzy matching, state and status filters, combined filters, duplicate company names, empty results and page refresh.
+The application was manually tested across 13 validation categories:
 
-## Project Status
+1. Current company name search
+2. Previous company name search
+3. Exact company-number search
+4. Fuzzy spelling search
+5. State filters
+6. Company-status filters
+7. Blank previous names
+8. Company detail verification
+9. Combined filters
+10. No-results handling
+11. Duplicate company names
+12. Case and whitespace handling
+13. Page refresh and dataset reload
 
-Core application development and manual validation are complete. Production deployment and final submission preparation are in progress.
+All 13 categories passed during browser testing.
+
+## Deployment
+
+The application is deployed using Vercel and connected to the GitHub repository.
 
 ## Developer
 
