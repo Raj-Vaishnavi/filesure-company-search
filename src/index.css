@@ -1,0 +1,53 @@
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #26352e;
+  background: #f7f6f1;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --primary: #173d32;
+  --primary-hover: #245343;
+  --background: #f7f6f1;
+  --surface: #ffffff;
+  --text: #26352e;
+  --muted: #718078;
+  --border: #e2e7e2;
+  --success: #24734c;
+  --success-bg: #e5f2e9;
+
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
